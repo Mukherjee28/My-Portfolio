@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Iris-based Biomentric Attendance System",
+    "imageSrc": "projects/iris.png",
+    "description": "Engineered contactless authentication program and achieved 94% accuracy with <2s response time.",
+    "skills": ["Python", "OpenCV", "CSV"],
+    "report": "https://drive.google.com/file/d/1sY3nmxNmnOZqsNT7jI5rMLQskn-dcFdN/view?usp=drivesdk",
+    "source": "https://github.com/Mukherjee28/Iris-Based-Bometric-Attendance-System.git"
+  },
+  {
+    "title": "The Spice Route - South",
+    "imageSrc": "projects/spice.png",
+    "description": "Utilised MongoDB pipelies, applied CI/CD practises and boosted engagement by 35%.",
+    "skills": ["HTML&CSS", "JavaScript", "Express", "Node"],
+    "report": "https://drive.google.com/file/d/1uCeDHWWJ0kL2J_jvYnOyCA8SnJY3n7S-/view?usp=drivesdk",
+    "source": "https://github.com/Mukherjee28/Spice-Route---South.git"
+  },
+  {
+    "title": "Fake News Detection Using TruthDetector",
+    "imageSrc": "projects/truth.png",
+    "description": "Made a rule-based and credibility scoring NLP model achieving 88% f-1 score on a Kaggle dataset. ",
+    "skills": ["NLP", "Python", "Machine Learning"],
+    "report": "https://drive.google.com/file/d/1qNuK88w6hFcoU8mCIlnkVkWRJ_qO7BJh/view?usp=drivesdk",
+    "source": "https://github.com/Mukherjee28/Fake-News-Detection.git"
+  }
+]

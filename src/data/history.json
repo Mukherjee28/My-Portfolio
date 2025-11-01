@@ -1,0 +1,29 @@
+[
+  {
+    "role": "Technology Job Simulation",
+    "organisation": "Deloitte Virtual Internship",
+    "startDate": "May, 2025",
+    "endDate": "July, 2025",
+    "experiences": ["Converted IIoT data into unified structure", "Created visual wireframes to support UX and contribute to 70% UI planning."],
+    "imageSrc": "history/deloitte.png"
+  },
+  {
+    "role": "Front-end Developer Intern",
+    "organisation": "MotionCut",
+    "startDate": "Feb, 2025",
+    "endDate": "Apr, 2025",
+    "experiences": ["Improved mobile usability by 20%", "Collaborated in agile sprints", "Used Git for version control."],
+    "imageSrc": "history/motioncut.png"
+  },
+  {
+    "role": "Web Developer Intern",
+    "organisation": "Rinex.ai",
+    "startDate": "Nov, 2023",
+    "endDate": "Jan, 2024",
+    "experiences": [
+      "Built and maintained responsive web pages",
+      "Participated in code reviews, debugging and basic backend integration."
+    ],
+    "imageSrc": "history/rinex.png"
+  }
+]
